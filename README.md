@@ -11,11 +11,11 @@ This package is a broad, responsive website and school-management foundation. It
 - Responsive styling and shared navigation.
 
 ## Critical status disclosure
-The Supabase project URL and publishable key are configured, but the website is NOT yet functionally connected: no Supabase client library or authentication/data workflows are implemented. The HTML portal pages are interface scaffolds. Forms and portal actions do not save data. No real authentication, admissions processing, result publication, payment processing, file upload, messaging or notification delivery is active until implemented and tested.
+The Supabase project URL and publishable key are configured. This update implements Supabase email/password sign-in, profile role lookup, role-based portal redirects and sign-out. Most school workflows remain unimplemented and must not be treated as production-ready. The HTML portal pages are interface scaffolds. Forms and portal actions do not save data. No real authentication, admissions processing, result publication, payment processing, file upload, messaging or notification delivery is active until implemented and tested.
 
 ## Setup
 1. Create a new Supabase project for Caritas.
-2. In Supabase SQL Editor, review and run `supabase/schema.sql`. Have a qualified developer review all policies before entering real student data.
+2. The owner has already created the initial database schema in the Caritas Supabase project. Do NOT run either SQL file in this ZIP; they are larger alternative drafts, not safe migrations for the existing database.
 3. The supplied Caritas Supabase project URL and publishable key are already entered in both `js/config.js` and the legacy root `config.js`. Never put a service-role or secret key in browser code.
 4. Configure Supabase Auth email settings, password reset, email invitation and redirect URLs.
 5. Create the first administrator securely. Do not allow public visitors to assign themselves admin/teacher roles. Set roles through a trusted server-side process.
