@@ -1,0 +1,9 @@
+CARITAS SECONDARY SCHOOL — SUPABASE STATUS
+
+Project URL and browser publishable key have been entered into:
+- js/config.js (loaded by the website pages)
+- config.js (legacy duplicate)
+
+IMPORTANT: This is configuration only. It does not mean the website is connected or that login, admissions, student profiles, matriculation numbers, results, or admin functions work. The Supabase JS client and secure workflows still need to be implemented.
+
+Do not run either SQL file yet. The SQL files are starter drafts and require security review/hardening before deployment. In particular, verify function execution privileges, role checks, profile provisioning, and all Row Level Security policies. Never place a service_role/secret key in browser files.

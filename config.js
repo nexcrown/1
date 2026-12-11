@@ -1,6 +1,9 @@
-/* Configure only with your Supabase project URL and publishable/anon key.
-   Never place a service_role/secret key in browser code. */
+/* Caritas Secondary School — Supabase project configuration.
+   The publishable key is intended for browser use. Database security must still
+   be enforced with Supabase Auth, Row Level Security, and server-side workflows.
+   Never put a secret/service_role key in this file.
+*/
 window.CARITAS_CONFIG = {
-  supabaseUrl: "https://YOUR-PROJECT.supabase.co",
-  supabaseAnonKey: "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY"
+  supabaseUrl: "https://qkunbxgmajvpxebihvua.supabase.co",
+  supabaseAnonKey: "sb_publishable_l0cBiaxUsfmPRlgrVUMCcQ_lS8h76yK"
 };

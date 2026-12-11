@@ -11,12 +11,12 @@ This package is a broad, responsive website and school-management foundation. It
 - Responsive styling and shared navigation.
 
 ## Critical status disclosure
-The HTML portal pages are interface scaffolds, not a production school management system yet. Forms and portal actions are deliberately not represented as successfully saving data. No real authentication, database connection, result publication, payment processing, file upload, messaging or notification delivery is active until configured and tested.
+The Supabase project URL and publishable key are configured, but the website is NOT yet functionally connected: no Supabase client library or authentication/data workflows are implemented. The HTML portal pages are interface scaffolds. Forms and portal actions do not save data. No real authentication, admissions processing, result publication, payment processing, file upload, messaging or notification delivery is active until implemented and tested.
 
 ## Setup
 1. Create a new Supabase project for Caritas.
 2. In Supabase SQL Editor, review and run `supabase/schema.sql`. Have a qualified developer review all policies before entering real student data.
-3. In `js/config.js`, replace the placeholder project URL and publishable/anon key. Never put a service-role or secret key in browser code.
+3. The supplied Caritas Supabase project URL and publishable key are already entered in both `js/config.js` and the legacy root `config.js`. Never put a service-role or secret key in browser code.
 4. Configure Supabase Auth email settings, password reset, email invitation and redirect URLs.
 5. Create the first administrator securely. Do not allow public visitors to assign themselves admin/teacher roles. Set roles through a trusted server-side process.
 6. Implement Supabase client authentication and role checks. Apply least-privilege Row Level Security policies for every table and storage bucket.
