@@ -1,0 +1,13 @@
+# Security and child-data checklist
+- Treat student records, grades, attendance, parent contacts and financial records as confidential.
+- Use Supabase Auth; never implement password storage yourself.
+- Assign roles only from trusted server-side/admin processes.
+- Enforce Row Level Security on every table and storage bucket.
+- Test cross-account access denial (student A must never read student B).
+- Require MFA for administrators and staff where supported.
+- Keep service-role keys and payment secrets on server-side systems only.
+- Log admission approvals, matriculation issuance, grade edits, result publication and payment reconciliation.
+- Use server-side validation and rate limits for public forms.
+- Obtain appropriate parent/guardian permissions and publish a clear privacy notice.
+- Establish retention, correction, export and deletion procedures.
+- Have a qualified security professional review before launch.
