@@ -3,7 +3,8 @@
 This package is a broad, responsive website and school-management foundation. It includes public pages, separate role portals, a Supabase database starter and setup guidance.
 
 ## Included
-- Public website: Home, About, Academics, Admissions, Student Life, News, Contact.
+- Public website: Home, About, Academics, Admissions, Student Life, News, Contact, Gallery, Leadership, Calendar, FAQs, Policies, Careers and Alumni.
+- Official school crest supplied by the user is installed as `assets/caritas-logo.jpg` and used in the site header and favicon.
 - Login entry point and Student, Parent, Teacher and Administrator portal interfaces.
 - Student onboarding policy: only school-approved admissions receive official accounts and matriculation numbers.
 - Supabase SQL starter for profiles, roles, admissions, students, parents, classes, subjects, teachers, results, attendance, assignments, fees, payments, announcements, timetables and audit logs.
@@ -40,3 +41,19 @@ Suggested format: `CSS/YYYY/00001`. The SQL includes a restricted function that 
 
 ## Important
 Do not use this starter to store real student records or collect fees until the backend and security controls have been implemented and independently tested.
+
+## School identity and content still required
+The supplied crest reads `CARITAS Secondary School` and the motto `Love, Moral & Knowledge.` The website uses that motto. Before launch, provide and verify the school's physical address, official telephone/email, head of school and staff profiles, approved campus/student photos, admission requirements, term dates, policies, social links and any claims about accreditation, examination results or facilities. Do not publish invented details.
+
+## V1 scope
+This is the first public website and portal-interface release. Some pages contain clearly marked content prompts. The portals are still interface scaffolds; the database starter is not a completed production backend. Upgrade in stages after the public site is reviewed and published.
+
+
+## IMPORTANT: Publish the updated public logo and website
+1. Download and extract this ZIP on your device.
+2. Open the extracted `caritas-secondary-school` folder.
+3. Upload **the contents inside that folder** (including `index.html`, `assets`, `css`, and `js`) to the root of your GitHub Pages repository. Do not upload only the ZIP, and do not leave the website nested inside an extra folder unless your Pages settings publish that folder.
+4. Confirm that `assets/caritas-logo.jpg` exists in the repository and that `index.html` is at the published site root.
+5. After deployment, hard-refresh the website or open it in a private/incognito tab to avoid cached old files.
+
+The official school crest is now displayed directly in the HTML header on every public page, rather than relying on JavaScript to insert the entire header. The portal and form features remain starter/demo interfaces until a secure backend is connected.
